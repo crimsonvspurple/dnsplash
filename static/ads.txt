@@ -1,5 +1,5 @@
 # Site: dobbernomics.com
-# Updated on December 7th at 6:05am
+# Updated on December 8th at 9:44am
 # contact=advertising@snack-media.com
 # ADS.TXT V2
 
@@ -1382,6 +1382,7 @@ improvedigital.com, 2515, RESELLER
 uis.mobfox.com, 93308, RESELLER, 5529a3d1f59865be
 iion.io, 10181, DIRECT, 013a29748465dc57
 richaudience.com,8DtpieQKxi,DIRECT
+nativo.com, 6218, DIRECT, 59521ca7cc5e9fee. 
 
 
 # TripleLift
