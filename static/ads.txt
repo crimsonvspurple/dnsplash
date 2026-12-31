@@ -1,5 +1,5 @@
 # Site: dobbernomics.com
-# Updated on December 30th at 4:52am
+# Updated on December 31st at 4:56am
 # contact=advertising@snack-media.com
 # ADS.TXT V2
 
@@ -1588,10 +1588,8 @@ sonobi.com, 71b80deecc, RESELLER, d1a215d9eb5aee9e #EBDA
 
 
 # Smart
-smartadserver.com, 3786, RESELLER, 060d053dcf45cbf3 #EBDA
-sharethrough.com, 3786, DIRECT, d53b998a7bd4ecd2
-sharethrough.com, 3786, RESELLER, d53b998a7bd4ecd2
-sharethrough.com, 3786-OB, RESELLER, d53b998a7bd4ecd2
+smartadserver.com, 3786, RESELLER, 060d053dcf45cbf3
+sharethrough.com, 3786, RESELLER, 060d053dcf45cbf3
 pubmatic.com, 156557, RESELLER
 rubiconproject.com, 18694, RESELLER, 0bfd66d529a55807
 openx.com, 540274407, RESELLER, 6a698e2ec38604c6
